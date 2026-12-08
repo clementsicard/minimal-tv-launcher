@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="320dp"
+    android:height="180dp"
+    android:viewportWidth="320"
+    android:viewportHeight="180">
+
+    <!-- Deep obsidian backdrop -->
+    <path
+        android:fillColor="#0E131D"
+        android:pathData="M0,0h320v180h-320z" />
+
+    <!-- Subtle frosted glass dock bar -->
+    <path
+        android:fillColor="#1AFFFFFF"
+        android:pathData="M56,118 h208 a16,16 0 0,1 16,16 v8 a16,16 0 0,1 -16,16 h-208 a16,16 0 0,1 -16,-16 v-8 a16,16 0 0,1 16,-16 z" />
+
+    <!-- Three minimalist glass tiles inside the dock -->
+    <path
+        android:fillColor="#66FFFFFF"
+        android:pathData="M72,126 h46 a6,6 0 0,1 6,6 v12 a6,6 0 0,1 -6,6 h-46 a6,6 0 0,1 -6,-6 v-12 a6,6 0 0,1 6,-6 z" />
+    <path
+        android:fillColor="#E6FFFFFF"
+        android:pathData="M137,124 h46 a6,6 0 0,1 6,6 v16 a6,6 0 0,1 -6,6 h-46 a6,6 0 0,1 -6,-6 v-16 a6,6 0 0,1 6,-6 z" />
+    <path
+        android:fillColor="#66FFFFFF"
+        android:pathData="M202,126 h46 a6,6 0 0,1 6,6 v12 a6,6 0 0,1 -6,6 h-46 a6,6 0 0,1 -6,-6 v-12 a6,6 0 0,1 6,-6 z" />
+
+    <!-- Minimalist TV screen outline above -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#CCFFFFFF"
+        android:strokeWidth="3.5"
+        android:pathData="M124,36 h72 a10,10 0 0,1 10,10 v38 a10,10 0 0,1 -10,10 h-72 a10,10 0 0,1 -10,-10 v-38 a10,10 0 0,1 10,-10 z" />
+    <path
+        android:fillColor="#CCFFFFFF"
+        android:pathData="M144,102 h32 a2,2 0 0,1 2,2 v0 a2,2 0 0,1 -2,2 h-32 a2,2 0 0,1 -2,-2 v0 a2,2 0 0,1 2,-2 z" />
+</vector>
